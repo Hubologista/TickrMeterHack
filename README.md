@@ -1,3 +1,6 @@
+<img width="1920" height="1080" alt="WhatsApp Image 2026-12-05 at 16 41 00" src="https://github.com/user-attachments/assets/e6eb3f60-89d2-4c5d-a5f4-07980948b482" />
+
+
 # TickrMeterHack
 Trying to reverse engineer the TickrMeter
 The Firmware of the TickrMeter provides interesting functionalities but the battery level drainage is really annoying.
