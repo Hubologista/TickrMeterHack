@@ -10,3 +10,24 @@ Some info about the device I have:
 - IoT board: ESP32-WROOM-32E
 - HW revision: Pcb 1.6 2022.01.11
 
+
+# PinOut
+EP_POWER 19
+
+EPD_BUSY 18
+
+EPD_RST  26
+
+EPD_DC   27
+
+EPD_CS   15
+
+EPD_SCK  13
+
+EPD_MOSI 14
+
+
+EP_Power is responsible for switching all the power circuitry that supports the Epaper module.
+If it's undefined, the Ep3.3 via reads 0v (with the module disconnected)
+When brought low, it switches the small transistor placed right next to the ribbon socket and then turns on the power for the module.
+
